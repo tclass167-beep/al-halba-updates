@@ -1,7 +1,7 @@
 {
- "version": "5.4.6",
- "file": "Al-Halba_v5.4.6_update.zip",
- "md5": "7e9ee872c5f6e88c4bab4fe313b80a3e",
- "notes": "مربّع الشات بـ OBS صار نظيف (ما في كاميرا وراه) والكتابة أكبر، وتركيب السينات ما بقى يمحي إعداداتك",
- "url": "https://github.com/tclass167-beep/al-halba/raw/main/releases/v5.4.6/Al-Halba_v5.4.6_update.zip"
+ "version": "5.4.7",
+ "file": "Al-Halba_v5.4.7_update.zip",
+ "md5": "c963b5faa0ba3a79b22366206ec03806",
+ "notes": "شات Kick رجع يشتغل (المفتاح الجديد)، أسماء اللاعبين والضيوف بتنكتب من اللوحة وقت الحلقة، صوت الانتقال بين الفقرات أوطى، والتصويت بيبيّن عدد الأصوات لحد 10",
+ "url": "https://github.com/tclass167-beep/al-halba/raw/main/releases/v5.4.7/Al-Halba_v5.4.7_update.zip"
 }
