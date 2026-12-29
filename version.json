@@ -1,7 +1,7 @@
 {
- "version": "5.4.8",
- "file": "Al-Halba_v5.4.8_update.zip",
- "md5": "6e89569fa6b25bdbc924cf3d0a4b97e3",
- "notes": "شاشة الأسئلة للضيوف: رابط بيفتحوه عالتلفون وبيشوفوا السؤال والعدّاد بس (بلا الجواب). من القائمة: 🔗 انسخ رابط الضيوف",
- "url": "https://github.com/tclass167-beep/al-halba/raw/main/releases/v5.4.8/Al-Halba_v5.4.8_update.zip"
+ "version": "5.4.9",
+ "file": "Al-Halba_v5.4.9_update.zip",
+ "md5": "b6444848ff94487a85db3643dfab671a",
+ "notes": "الإعدادات صارت مشتركة لايف بين هايبر وتينو، المؤثرات أوطى، مواضيع للأسئلة (تاريخ، حروب التاريخ، بلدان، عامة...) وشاشة أسئلة للضيوف",
+ "url": "https://github.com/tclass167-beep/al-halba/raw/main/releases/v5.4.9/Al-Halba_v5.4.9_update.zip"
 }
