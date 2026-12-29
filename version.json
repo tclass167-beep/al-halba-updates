@@ -1,7 +1,7 @@
 {
- "version": "5.4.9",
- "file": "Al-Halba_v5.4.9_update.zip",
- "md5": "b6444848ff94487a85db3643dfab671a",
- "notes": "الإعدادات صارت مشتركة لايف بين هايبر وتينو، المؤثرات أوطى، مواضيع للأسئلة (تاريخ، حروب التاريخ، بلدان، عامة...) وشاشة أسئلة للضيوف",
- "url": "https://github.com/tclass167-beep/al-halba/raw/main/releases/v5.4.9/Al-Halba_v5.4.9_update.zip"
+ "version": "5.5.0",
+ "file": "Al-Halba_v5.5.0_update.zip",
+ "md5": "b12bf673d1a59d6a51a8c718a1fffbfe",
+ "notes": "الشات صار جزء من اللعبة: بيختار موضوع السؤال، بيساعد اللاعب (اسأل الشات)، وأبطال الشات بنقاط. + إعدادات مشتركة لايف، مؤثرات أوطى، وتشيك قبل البث",
+ "url": "https://github.com/tclass167-beep/al-halba/raw/main/releases/v5.5.0/Al-Halba_v5.5.0_update.zip"
 }
