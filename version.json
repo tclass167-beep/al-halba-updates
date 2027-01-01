@@ -1,7 +1,7 @@
 {
- "version": "5.5.1",
- "file": "Al-Halba_v5.5.1_update.zip",
- "md5": "73e82f6e4d5dd383ca5fc960f86a0a75",
- "notes": "بازر للضيوف: زر أحمر عتلفون الضيف (نفس رابط الأسئلة)، أول واحد بيكبّس اسمه بيطلع عالشاشة. غلط؟ البازر بينفتح للباقي",
- "url": "https://github.com/tclass167-beep/al-halba/raw/main/releases/v5.5.1/Al-Halba_v5.5.1_update.zip"
+ "version": "5.5.2",
+ "file": "Al-Halba_v5.5.2_update.zip",
+ "md5": "8a6498c256f7b312b6e86878395080dd",
+ "notes": "زر تشغيل واحد: Start_Al-Halba.bat بيفتح اللعبة و OBS ورابط الكاميرا سوا",
+ "url": "https://github.com/tclass167-beep/al-halba/raw/main/releases/v5.5.2/Al-Halba_v5.5.2_update.zip"
 }
