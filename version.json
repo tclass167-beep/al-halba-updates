@@ -1,7 +1,7 @@
 {
- "version": "5.5.0",
- "file": "Al-Halba_v5.5.0_update.zip",
- "md5": "b12bf673d1a59d6a51a8c718a1fffbfe",
- "notes": "الشات صار جزء من اللعبة: بيختار موضوع السؤال، بيساعد اللاعب (اسأل الشات)، وأبطال الشات بنقاط. + إعدادات مشتركة لايف، مؤثرات أوطى، وتشيك قبل البث",
- "url": "https://github.com/tclass167-beep/al-halba/raw/main/releases/v5.5.0/Al-Halba_v5.5.0_update.zip"
+ "version": "5.5.1",
+ "file": "Al-Halba_v5.5.1_update.zip",
+ "md5": "73e82f6e4d5dd383ca5fc960f86a0a75",
+ "notes": "بازر للضيوف: زر أحمر عتلفون الضيف (نفس رابط الأسئلة)، أول واحد بيكبّس اسمه بيطلع عالشاشة. غلط؟ البازر بينفتح للباقي",
+ "url": "https://github.com/tclass167-beep/al-halba/raw/main/releases/v5.5.1/Al-Halba_v5.5.1_update.zip"
 }
